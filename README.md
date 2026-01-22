@@ -10,13 +10,6 @@ A simple and elegant web application that allows users to search for any GitHub 
 
 ---
 
-## 📸 Screenshots
-
-
-
-![GitHub-User-Finder UI](https://via.placeholder.com/900x450?text=GitHub+Profile+Finder+UI)
-
----
 
 ## ✨ Features
 
@@ -53,6 +46,7 @@ A simple and elegant web application that allows users to search for any GitHub 
  ┣ 📜 style.css
  ┣ 📜 script.js
  ┗ 📜 README.md
+
 ```
 
 ---
@@ -71,13 +65,15 @@ A simple and elegant web application that allows users to search for any GitHub 
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/your-username/github-user-finder.git
+   git clone https://github.com/devansh934/github-user-finder.git
+   
    ```
 
 2. Navigate to the project folder
 
    ```bash
    cd github-user-finder
+   
    ```
 
 3. Open `index.html` in your browser
