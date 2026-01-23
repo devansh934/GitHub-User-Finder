@@ -85,11 +85,13 @@ A simple and elegant web application that allows users to search for any GitHub 
 
 ### 🔹 Home / Search
 
-*(Add screenshot here)*
+<img width="1893" height="871" alt="Screenshot 2026-01-23 142941" src="https://github.com/user-attachments/assets/920ec40b-19dc-4fd6-bc00-d3bac1e31fec" />
+
 
 ### 🔹 User Profile & Repositories
 
-*(Add screenshot here)*
+<img width="1886" height="851" alt="Screenshot 2026-01-23 142646" src="https://github.com/user-attachments/assets/39b46201-d5fc-4f0b-9e8d-5d983c0b39a0" />
+
 
 ---
 
@@ -109,11 +111,6 @@ Feel free to fork the repo, create a branch, and submit a pull request.
 
 ---
 
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
----
 
 ## 🙌 Acknowledgements
 
