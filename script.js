@@ -161,5 +161,6 @@ function formatDate(dateString) {
   });
 }
 
-searchInput.value = "devansh934";
+searchInput.value = "";
+
 searchUser();
