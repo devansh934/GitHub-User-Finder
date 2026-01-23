@@ -6,7 +6,7 @@ A simple and elegant web application that allows users to search for any GitHub 
 
 ## 🚀 Live Demo
 
-![GitHub-User-Finder – Live Demo](https://devansh934.github.io/GitHub-User-Finder/)
+[GitHub-User-Finder – Live Demo](https://devansh934.github.io/GitHub-User-Finder/)
 
 ---
 
