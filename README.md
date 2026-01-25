@@ -65,14 +65,14 @@ A simple and elegant web application that allows users to search for any GitHub 
 1. Clone the repository
 
    ```bash
-   git clone https://github.com/devansh934/github-user-finder.git
+   git clone https://github.com/devansh934/GitHub-User-Finder.git
    
    ```
 
 2. Navigate to the project folder
 
    ```bash
-   cd github-user-finder
+   cd GitHub-User-Finder
    
    ```
 
